@@ -8,8 +8,11 @@ import { MUSCLE_NAME_FR } from "../utils/muscles";
 import {
   Save, CheckCircle2, Circle, Timer, PlayCircle, Flame, Zap,
   Target, Activity, AlertTriangle, TrendingDown, Clock,
-  ChevronDown, ChevronUp, Info, Trophy, X, Plus, Search, Share2, Play, Check, Calendar, Settings, Edit2
+  ChevronDown, ChevronUp, Info, Trophy, X, Plus, Search, Share2, Play, Check, Calendar, Settings, Edit2,
+  BookOpen, Lightbulb, Hourglass, Layers
 } from "lucide-react";
+import { BUILT_IN_SESSION_KEYS, sessions as defaultSessions } from "../data/sessions";
+import { getExerciseGuide, describeTempo, formatRest, estimateSessionMinutes, countSessionSets, LEVEL_STYLES } from "../data/exerciseGuides";
 import { syncWorkoutToAppleHealth } from "../utils/health";
 import { hapticLight, hapticMedium, hapticSuccess } from "../utils/native";
 import { triggerHaptic } from "../utils/haptics";
@@ -332,11 +335,15 @@ const VideoModal = ({ exo, onClose }) => {
 };
 
 // ─── ExerciseCard ───────────────────────────────────────────
-const ExerciseCard = ({ exo, index, sessionId, onRemoveRequest }) => {
+const ExerciseCard = ({ exo, index, total, onRemoveRequest }) => {
   const { history, currentInput, getSetsForExo, handleSetChange, toggleSetDone, cycleSetTag, startTimer, stopTimer, energyLevel, allExercises, gender, age, currentBodyWeight, height } = useApp();
   const [open, setOpen] = useState(true);
   const [isBypassed, setIsBypassed] = useState(false);
   const [showVideoModal, setShowVideoModal] = useState(false);
+  const [showGuide, setShowGuide] = useState(false);
+  const guide = useMemo(() => getExerciseGuide(exo), [exo]);
+  const tempoText = describeTempo(exo.tempo);
+  const isSuperset = Boolean(exo.superset);
 
   const sets = getSetsForExo(exo.id);
   const advice = getAdvice(exo, history[exo.id]||[], sets, energyLevel, allExercises, currentInput);
@@ -428,13 +435,32 @@ const ExerciseCard = ({ exo, index, sessionId, onRemoveRequest }) => {
       <div className="p-4 flex items-start justify-between gap-3">
         <div className="flex-1 min-w-0">
           <div className="flex flex-wrap items-center gap-2 mb-1">
+            {total > 0 && <span className="text-[10px] font-black text-slate-500 tracking-wider">{index + 1}/{total}</span>}
             <span className={`badge ${isCardio ? "badge-orange" : "badge-slate"}`}>{isCardio && <Flame size={8} />} {exo.muscle}</span>
+            {isSuperset && <span className="badge badge-purple"><Layers size={8} /> Superset</span>}
             {doneSets > 0 && <span className="badge badge-blue">{doneSets}/{totalSets} ✓</span>}
             {doneSets === totalSets && totalSets > 0 && <span className="badge badge-green">Complet ✓</span>}
           </div>
           <h3 className="text-base font-bold text-white leading-tight">{exo.name}</h3>
-          {exo.note && <p className="text-[11px] text-slate-500 italic mt-0.5">{exo.note}</p>}
-          {exo.tempo && !isCardio && <p className="text-[10px] text-blue-400 mt-1 font-mono tracking-wider">⏱ {exo.tempo}</p>}
+          <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
+            <span className="text-[10px] font-bold text-white bg-white/8 border border-white/10 rounded-md px-1.5 py-0.5">
+              {exo.sets} × {exo.reps} {isTime ? (exo.unit === "minutes" ? "min" : "s") : "reps"}
+            </span>
+            {formatRest(adaptedRest) && exo.rest > 0 && (
+              <span className="text-[10px] font-bold text-blue-300 bg-blue-500/10 border border-blue-500/20 rounded-md px-1.5 py-0.5 flex items-center gap-1">
+                <Hourglass size={9} /> Repos {formatRest(adaptedRest)}
+              </span>
+            )}
+            {isSuperset && exo.rest === 0 && (
+              <span className="text-[10px] font-bold text-purple-300 bg-purple-500/10 border border-purple-500/20 rounded-md px-1.5 py-0.5">Enchaîne sans repos</span>
+            )}
+          </div>
+          {exo.note && <p className="text-[11px] text-slate-400 mt-1.5 leading-snug">{exo.note}</p>}
+          {exo.tempo && !isCardio && (
+            <p className="text-[10px] text-blue-400 mt-1 tracking-wide">
+              <span className="font-mono">⏱ {exo.tempo}</span>{tempoText && <span className="text-slate-500"> — {tempoText}</span>}
+            </p>
+          )}
         </div>
         <div className="flex items-center gap-2 shrink-0">
           <button
@@ -483,6 +509,35 @@ const ExerciseCard = ({ exo, index, sessionId, onRemoveRequest }) => {
                       </div>
                     ))}
                   </div>
+                </div>
+              )}
+
+              {/* Points clés technique */}
+              {guide && (
+                <div className="bg-amber-950/15 border border-amber-500/15 rounded-xl">
+                  <button
+                    onClick={() => setShowGuide(v => !v)}
+                    className="w-full flex items-center justify-between px-3 py-2 text-[10px] font-bold text-amber-400 uppercase tracking-wider"
+                  >
+                    <span className="flex items-center gap-1.5"><Lightbulb size={10} /> Points clés technique</span>
+                    {showGuide ? <ChevronUp size={12} /> : <ChevronDown size={12} />}
+                  </button>
+                  {showGuide && (
+                    <div className="px-3 pb-3 space-y-1.5">
+                      <ul className="space-y-1">
+                        {guide.cues.map((c, i) => (
+                          <li key={i} className="text-xs text-slate-300 flex gap-2 leading-snug">
+                            <Check size={12} className="text-emerald-400 shrink-0 mt-0.5" /> {c}
+                          </li>
+                        ))}
+                      </ul>
+                      {guide.mistake && (
+                        <p className="text-xs text-red-300/90 flex gap-2 leading-snug pt-1 border-t border-white/5">
+                          <AlertTriangle size={12} className="text-red-400 shrink-0 mt-0.5" /> À éviter : {guide.mistake}
+                        </p>
+                      )}
+                    </div>
+                  )}
                 </div>
               )}
 
@@ -778,6 +833,11 @@ const Workout = () => {
   }, [location.state, setCurrentSession]);
 
   const session = userSessions[currentSession] || { category: "Perso", exercises: [], color: "from-indigo-600 to-indigo-800", title: "Séance Personnalisée", focus: "Ta séance sur mesure" };
+  const [showHowTo, setShowHowTo] = useState(false);
+  const sessionLevel = session.level || defaultSessions[currentSession]?.level || null;
+  const sessionGoal = session.goal || defaultSessions[currentSession]?.goal || null;
+  const sessionMinutes = useMemo(() => estimateSessionMinutes(session), [session]);
+  const sessionSets = useMemo(() => countSessionSets(session), [session]);
 
   // Completed session muscle load - fixed to properly count done sets
   const completedSessionLoad = useMemo(() => {
@@ -1293,7 +1353,7 @@ const Workout = () => {
               </button>
               
               {/* Croix rouge supprimer - visible sur iPhone */}
-              {!['A','B','C','D','E','F','G','H','I','J','K','L'].includes(key) && (
+              {!BUILT_IN_SESSION_KEYS.includes(key) && (
                 <button
                   onClick={(e) => { 
                     e.stopPropagation(); 
@@ -1339,6 +1399,15 @@ const Workout = () => {
         <div className="flex-1 min-w-0">
           <h2 className="text-xl font-black text-white mb-0.5">{session.title}</h2>
           <p className="text-sm text-blue-400 font-medium">{session.focus}</p>
+          {session.exercises.length > 0 && (
+            <div className="flex flex-wrap gap-1.5 mt-2.5">
+              {sessionLevel && <span className={`badge ${LEVEL_STYLES[sessionLevel] || "badge-slate"}`}>{sessionLevel}</span>}
+              <span className="badge badge-slate">⏱ ~{sessionMinutes} min</span>
+              <span className="badge badge-slate">{session.exercises.length} exercices</span>
+              <span className="badge badge-slate">{sessionSets} séries</span>
+            </div>
+          )}
+          {sessionGoal && <p className="text-xs text-slate-400 mt-2.5 leading-relaxed">🎯 {sessionGoal}</p>}
           {cnsScore !== null && (
             <p className="text-xs text-slate-500 mt-2 flex items-center gap-1.5">
               <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />
@@ -1346,7 +1415,7 @@ const Workout = () => {
             </p>
           )}
         </div>
-        {!['A','B','C','D','E','F','G','H','I','J','K','L'].includes(currentSession) && (
+        {!BUILT_IN_SESSION_KEYS.includes(currentSession) && (
           <button 
             onClick={() => {
               const newName = window.prompt("Nouveau nom de la séance :", session.category);
@@ -1618,14 +1687,53 @@ const Workout = () => {
         )}
       </AnimatePresence>
 
-      {/* Intensity legend */}
-      <div className="glass-card p-4 mb-6 border-purple-500/15">
-        <p className="text-[10px] font-bold text-purple-400 uppercase tracking-wider mb-3 flex items-center gap-2"><Zap size={10}/> Techniques d'Intensité (Clic sur N° dernière série)</p>
-        <div className="flex flex-wrap gap-2">
-          {[["🔥","Échec","red"],["💧","Drop Set","purple"],["⚡","Myo-Reps","yellow"]].map(([e,l,c])=>(
-            <span key={e} className={`badge badge-${c}`}>{e} {l}</span>
-          ))}
-        </div>
+      {/* Mode d'emploi de la séance */}
+      <div className="glass-card mb-6 border-purple-500/15 overflow-hidden">
+        <button
+          onClick={() => setShowHowTo(v => !v)}
+          className="w-full p-4 flex items-center justify-between text-left"
+        >
+          <span className="text-[11px] font-bold text-purple-300 uppercase tracking-wider flex items-center gap-2">
+            <BookOpen size={12} /> Comment suivre ta séance
+          </span>
+          {showHowTo ? <ChevronUp size={14} className="text-slate-500" /> : <ChevronDown size={14} className="text-slate-500" />}
+        </button>
+        {showHowTo && (
+          <div className="px-4 pb-4 space-y-3 text-xs text-slate-300 leading-relaxed">
+            <ol className="space-y-2">
+              <li><span className="font-black text-white">1. Échauffe-toi 5 min</span> (cardio léger), puis 1-2 séries légères sur le premier exercice.</li>
+              <li><span className="font-black text-white">2. Fais les exercices dans l'ordre.</span> Le plus lourd est toujours en premier.</li>
+              <li><span className="font-black text-white">3. Note le poids et les reps</span> de chaque série, puis appuie sur <CheckCircle2 size={12} className="inline text-blue-400" /> : le chrono de repos démarre tout seul.</li>
+              <li><span className="font-black text-white">4. Valide la séance</span> en bas de page pour enregistrer ta progression.</li>
+            </ol>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <div className="bg-white/4 rounded-xl p-3 border border-white/5">
+                <p className="text-[10px] font-black text-blue-400 uppercase tracking-wider mb-1">8-12 reps</p>
+                <p>Fais au moins 8 répétitions. Quand tu atteins 12 sur toutes les séries, augmente la charge.</p>
+              </div>
+              <div className="bg-white/4 rounded-xl p-3 border border-white/5">
+                <p className="text-[10px] font-black text-blue-400 uppercase tracking-wider mb-1">Tempo 3-0-1-0</p>
+                <p>3 s pour descendre, 0 s de pause en bas, 1 s pour monter, 0 s de pause en haut.</p>
+              </div>
+              <div className="bg-white/4 rounded-xl p-3 border border-white/5">
+                <p className="text-[10px] font-black text-blue-400 uppercase tracking-wider mb-1">RPE (difficulté)</p>
+                <p>8 = il te restait 2 reps. Vise 7 à 9 : proche de l'échec, sans casser la technique.</p>
+              </div>
+              <div className="bg-white/4 rounded-xl p-3 border border-white/5">
+                <p className="text-[10px] font-black text-purple-400 uppercase tracking-wider mb-1">Superset</p>
+                <p>Deux exercices enchaînés sans repos, puis repos complet après le second.</p>
+              </div>
+            </div>
+            <div>
+              <p className="text-[10px] font-bold text-purple-400 uppercase tracking-wider mb-2">Techniques d'intensité (touche le n° de la dernière série)</p>
+              <div className="flex flex-wrap gap-2">
+                {[["🔥","Échec","red"],["💧","Drop Set","purple"],["⚡","Myo-Reps","yellow"]].map(([e,l,c])=>(
+                  <span key={e} className={`badge badge-${c}`}>{e} {l}</span>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Exercises */}
@@ -1654,7 +1762,7 @@ const Workout = () => {
         </motion.div>
       ) : (
         <>
-          {session.exercises.map((exo, i) => <ExerciseCard key={exo.id} exo={exo} index={i} sessionId={currentSession} onRemoveRequest={setExerciseToDelete} />)}
+          {session.exercises.map((exo, i) => <ExerciseCard key={exo.id} exo={exo} index={i} total={session.exercises.length} onRemoveRequest={setExerciseToDelete} />)}
           {/* Add exercise / session buttons */}
           <div className="flex gap-2 w-full mb-6">
             <button

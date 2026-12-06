@@ -5544,7 +5544,7 @@ export const exerciseLibrary = [
   },
   {
     "id": "og_0001",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "3/4 sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -5570,7 +5570,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0002",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "45° side bend",
     "sets": 3,
     "reps": "10-12",
@@ -5595,7 +5595,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0003",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Air bike",
     "sets": 3,
     "reps": "10-12",
@@ -5646,7 +5646,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0006",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Alternate heel touchers",
     "sets": 3,
     "reps": "10-12",
@@ -5776,7 +5776,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2355",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Arm slingers hanging bent knee legs",
     "sets": 3,
     "reps": "10-12",
@@ -5801,7 +5801,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2333",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Arm slingers hanging straight legs",
     "sets": 3,
     "reps": "10-12",
@@ -5853,7 +5853,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3204",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Arms overhead full sit-up (male)",
     "sets": 3,
     "reps": "10-12",
@@ -5905,7 +5905,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0011",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Assisted hanging knee raise",
     "sets": 3,
     "reps": "10-12",
@@ -5930,7 +5930,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0010",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Assisted hanging knee raise with throw down",
     "sets": 3,
     "reps": "10-12",
@@ -6030,7 +6030,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0012",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Assisted lying leg raise with lateral throw down",
     "sets": 3,
     "reps": "10-12",
@@ -6058,7 +6058,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0013",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Assisted lying leg raise with throw down",
     "sets": 3,
     "reps": "10-12",
@@ -6087,7 +6087,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0014",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Assisted motion russian twist",
     "sets": 3,
     "reps": "10-12",
@@ -6142,7 +6142,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0016",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Assisted prone hamstring",
     "sets": 3,
     "reps": "10-12",
@@ -6194,7 +6194,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1714",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Assisted prone rectus femoris stretch",
     "sets": 3,
     "reps": "10-12",
@@ -6273,7 +6273,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1712",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Assisted side lying adductor stretch",
     "sets": 3,
     "reps": "10-12",
@@ -6300,7 +6300,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1758",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Assisted sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -6675,7 +6675,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0969",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band alternating v-up",
     "sets": 3,
     "reps": "10-12",
@@ -6727,7 +6727,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0971",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band assisted wheel rollerout",
     "sets": 3,
     "reps": "10-12",
@@ -6806,7 +6806,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0972",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band bicycle crunch",
     "sets": 3,
     "reps": "10-12",
@@ -7048,7 +7048,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0979",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band horizontal pallof press",
     "sets": 3,
     "reps": "10-12",
@@ -7078,7 +7078,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0981",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band jack knife sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -7129,7 +7129,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0985",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band kneeling twisting crunch",
     "sets": 3,
     "reps": "10-12",
@@ -7181,7 +7181,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1002",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band lying straight leg raise",
     "sets": 3,
     "reps": "10-12",
@@ -7371,7 +7371,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0992",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band push sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -7478,7 +7478,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1011",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band seated twist",
     "sets": 3,
     "reps": "10-12",
@@ -7714,7 +7714,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1005",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band standing crunch",
     "sets": 3,
     "reps": "10-12",
@@ -7768,7 +7768,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1007",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band standing twisting crunch",
     "sets": 3,
     "reps": "10-12",
@@ -7988,7 +7988,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1014",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band v-up",
     "sets": 3,
     "reps": "10-12",
@@ -8012,7 +8012,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1015",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Band vertical pallof press",
     "sets": 3,
     "reps": "10-12",
@@ -8916,7 +8916,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0044",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Barbell good morning",
     "sets": 3,
     "reps": "10-12",
@@ -9855,7 +9855,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0071",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell press sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -10367,7 +10367,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0084",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell rollerout",
     "sets": 3,
     "reps": "10-12",
@@ -10392,7 +10392,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0083",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell rollerout from bench",
     "sets": 3,
     "reps": "10-12",
@@ -10681,7 +10681,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0094",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell seated twist",
     "sets": 3,
     "reps": "10-12",
@@ -10733,7 +10733,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0096",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell side bent v. 2",
     "sets": 3,
     "reps": "10-12",
@@ -10872,7 +10872,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2799",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell sitted alternate leg raise",
     "sets": 3,
     "reps": "10-12",
@@ -10896,7 +10896,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2800",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell sitted alternate leg raise (female)",
     "sets": 3,
     "reps": "10-12",
@@ -11061,7 +11061,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0103",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell standing ab rollerout",
     "sets": 3,
     "reps": "10-12",
@@ -11369,7 +11369,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0112",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Barbell standing twist",
     "sets": 3,
     "reps": "10-12",
@@ -11530,7 +11530,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0116",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Barbell straight leg deadlift",
     "sets": 3,
     "reps": "10-12",
@@ -12249,7 +12249,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3544",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Bodyweight incline side plank",
     "sets": 3,
     "reps": "10-12",
@@ -12565,7 +12565,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0138",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Bottoms-up",
     "sets": 3,
     "reps": "10-12",
@@ -12619,7 +12619,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2466",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Bridge - mountain climber (cross body)",
     "sets": 3,
     "reps": "10-12",
@@ -12681,7 +12681,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0870",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Butt-ups",
     "sets": 3,
     "reps": "10-12",
@@ -12708,7 +12708,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1494",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Butterfly yoga pose",
     "sets": 3,
     "reps": "10-12",
@@ -12790,7 +12790,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3235",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Cable assisted inverse leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -13613,7 +13613,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0174",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable judo flip",
     "sets": 3,
     "reps": "10-12",
@@ -13669,7 +13669,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0175",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable kneeling crunch",
     "sets": 3,
     "reps": "10-12",
@@ -14952,7 +14952,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0873",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable reverse crunch",
     "sets": 3,
     "reps": "10-12",
@@ -15412,7 +15412,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0211",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable russian twists (on stability ball)",
     "sets": 3,
     "reps": "10-12",
@@ -15466,7 +15466,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0212",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable seated crunch",
     "sets": 3,
     "reps": "10-12",
@@ -15706,7 +15706,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2399",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable seated twist",
     "sets": 3,
     "reps": "10-12",
@@ -15812,7 +15812,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0222",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable side bend",
     "sets": 3,
     "reps": "10-12",
@@ -15838,7 +15838,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0221",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable side bend crunch (bosu ball)",
     "sets": 3,
     "reps": "10-12",
@@ -15863,7 +15863,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0223",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable side crunch",
     "sets": 3,
     "reps": "10-12",
@@ -16029,7 +16029,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0226",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable standing crunch",
     "sets": 3,
     "reps": "10-12",
@@ -16055,7 +16055,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0874",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable standing crunch (with rope attachment)",
     "sets": 3,
     "reps": "10-12",
@@ -16166,7 +16166,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0230",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable standing lift",
     "sets": 3,
     "reps": "10-12",
@@ -16631,7 +16631,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0242",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable tuck reverse crunch",
     "sets": 3,
     "reps": "10-12",
@@ -16657,7 +16657,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0243",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable twist",
     "sets": 3,
     "reps": "10-12",
@@ -16684,7 +16684,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0862",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cable twist (up-down)",
     "sets": 3,
     "reps": "10-12",
@@ -17063,7 +17063,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2963",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Captains chair straight leg raise",
     "sets": 3,
     "reps": "10-12",
@@ -17484,7 +17484,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0260",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cocoons",
     "sets": 3,
     "reps": "10-12",
@@ -17510,7 +17510,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1468",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Crab twist toe touch",
     "sets": 3,
     "reps": "10-12",
@@ -17536,7 +17536,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0262",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Cross body crunch",
     "sets": 3,
     "reps": "10-12",
@@ -17562,7 +17562,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0267",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Crunch (hands overhead)",
     "sets": 3,
     "reps": "10-12",
@@ -17587,7 +17587,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0271",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Crunch (on stability ball)",
     "sets": 3,
     "reps": "10-12",
@@ -17613,7 +17613,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0272",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Crunch (on stability ball, arms straight)",
     "sets": 3,
     "reps": "10-12",
@@ -17639,7 +17639,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0274",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Crunch floor",
     "sets": 3,
     "reps": "10-12",
@@ -17664,7 +17664,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3016",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Curl-up",
     "sets": 3,
     "reps": "10-12",
@@ -17744,7 +17744,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0276",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Dead bug",
     "sets": 3,
     "reps": "10-12",
@@ -17772,7 +17772,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0277",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Decline crunch",
     "sets": 3,
     "reps": "10-12",
@@ -17823,7 +17823,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0282",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Decline sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -20581,7 +20581,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0339",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Dumbbell lying femoral",
     "sets": 3,
     "reps": "10-12",
@@ -24000,7 +24000,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0407",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Dumbbell side bend",
     "sets": 3,
     "reps": "10-12",
@@ -25528,7 +25528,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0443",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Elbow-to-knee",
     "sets": 3,
     "reps": "10-12",
@@ -26067,7 +26067,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1560",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Exercise ball seated hamstring stretch",
     "sets": 3,
     "reps": "10-12",
@@ -26795,7 +26795,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3303",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Flag",
     "sets": 3,
     "reps": "10-12",
@@ -26822,7 +26822,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0456",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Flexion leg sit up (bent knee)",
     "sets": 3,
     "reps": "10-12",
@@ -26848,7 +26848,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0457",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Flexion leg sit up (straight arm)",
     "sets": 3,
     "reps": "10-12",
@@ -27008,7 +27008,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2429",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Frog crunch",
     "sets": 3,
     "reps": "10-12",
@@ -27033,7 +27033,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3301",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Frog planche",
     "sets": 3,
     "reps": "10-12",
@@ -27060,7 +27060,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3296",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Front lever",
     "sets": 3,
     "reps": "10-12",
@@ -27116,7 +27116,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0464",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Front plank with twist",
     "sets": 3,
     "reps": "10-12",
@@ -27144,7 +27144,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3315",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Full maltese",
     "sets": 3,
     "reps": "10-12",
@@ -27170,7 +27170,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3299",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Full planche",
     "sets": 3,
     "reps": "10-12",
@@ -27308,7 +27308,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3193",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Glute-ham raise",
     "sets": 3,
     "reps": "10-12",
@@ -27336,7 +27336,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0467",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Gorilla chin",
     "sets": 3,
     "reps": "10-12",
@@ -27363,7 +27363,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0469",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Groin crunch",
     "sets": 3,
     "reps": "10-12",
@@ -27471,7 +27471,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3202",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Half sit-up (male)",
     "sets": 3,
     "reps": "10-12",
@@ -27496,7 +27496,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1511",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Hamstring stretch",
     "sets": 3,
     "reps": "10-12",
@@ -27658,7 +27658,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1764",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hanging leg hip raise",
     "sets": 3,
     "reps": "10-12",
@@ -27683,7 +27683,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0472",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hanging leg raise",
     "sets": 3,
     "reps": "10-12",
@@ -27708,7 +27708,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1761",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hanging oblique knee raise",
     "sets": 3,
     "reps": "10-12",
@@ -27733,7 +27733,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0473",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hanging pike",
     "sets": 3,
     "reps": "10-12",
@@ -27759,7 +27759,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0474",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hanging straight leg hip raise",
     "sets": 3,
     "reps": "10-12",
@@ -27783,7 +27783,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0475",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hanging straight leg raise",
     "sets": 3,
     "reps": "10-12",
@@ -27808,7 +27808,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0476",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hanging straight twisting leg hip raise",
     "sets": 3,
     "reps": "10-12",
@@ -27865,7 +27865,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0484",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Hip raise (bent knee)",
     "sets": 3,
     "reps": "10-12",
@@ -28020,7 +28020,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1471",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Inchworm",
     "sets": 3,
     "reps": "10-12",
@@ -28047,7 +28047,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3698",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Inchworm v. 2",
     "sets": 3,
     "reps": "10-12",
@@ -28099,7 +28099,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0491",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Incline leg hip raise (leg straight)",
     "sets": 3,
     "reps": "10-12",
@@ -28258,7 +28258,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0495",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Incline twisting sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -28313,7 +28313,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0496",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Inverse leg curl (bench support)",
     "sets": 3,
     "reps": "10-12",
@@ -28339,7 +28339,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2400",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Inverse leg curl (on pull-up cable machine)",
     "sets": 3,
     "reps": "10-12",
@@ -28644,7 +28644,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0507",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Jackknife sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -28668,7 +28668,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0508",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Janda sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -28777,7 +28777,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0517",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Kettlebell advanced windmill",
     "sets": 3,
     "reps": "10-12",
@@ -28965,7 +28965,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0524",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Kettlebell bent press",
     "sets": 3,
     "reps": "10-12",
@@ -29135,7 +29135,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0530",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Kettlebell double windmill",
     "sets": 3,
     "reps": "10-12",
@@ -29189,7 +29189,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0532",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Kettlebell figure 8",
     "sets": 3,
     "reps": "10-12",
@@ -29272,7 +29272,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0535",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Kettlebell hang clean",
     "sets": 3,
     "reps": "10-12",
@@ -29837,7 +29837,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0554",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Kettlebell windmill",
     "sets": 3,
     "reps": "10-12",
@@ -29864,7 +29864,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0555",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Kick out sit",
     "sets": 3,
     "reps": "10-12",
@@ -29919,7 +29919,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3640",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Knee touch crunch",
     "sets": 3,
     "reps": "10-12",
@@ -29999,7 +29999,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3239",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Kneeling plank tap shoulder (male)",
     "sets": 3,
     "reps": "10-12",
@@ -30103,7 +30103,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3419",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "L-sit on floor",
     "sets": 3,
     "reps": "10-12",
@@ -30130,7 +30130,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0562",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Landmine 180",
     "sets": 3,
     "reps": "10-12",
@@ -30181,7 +30181,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3300",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lean planche",
     "sets": 3,
     "reps": "10-12",
@@ -30235,7 +30235,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0570",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Leg pull in flat bench",
     "sets": 3,
     "reps": "10-12",
@@ -30261,7 +30261,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1576",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Leg up hamstring stretch",
     "sets": 3,
     "reps": "10-12",
@@ -30909,7 +30909,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0582",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Lever kneeling leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -30936,7 +30936,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0583",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lever kneeling twist",
     "sets": 3,
     "reps": "10-12",
@@ -31015,7 +31015,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0586",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Lever lying leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -31042,7 +31042,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3195",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Lever lying two-one leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -31557,7 +31557,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1452",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lever seated crunch",
     "sets": 3,
     "reps": "10-12",
@@ -31583,7 +31583,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0595",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lever seated crunch (chest pad)",
     "sets": 3,
     "reps": "10-12",
@@ -31610,7 +31610,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3760",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lever seated crunch v. 2",
     "sets": 3,
     "reps": "10-12",
@@ -31744,7 +31744,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0598",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Lever seated hip adduction",
     "sets": 3,
     "reps": "10-12",
@@ -31770,7 +31770,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0599",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Lever seated leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -31797,7 +31797,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0600",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lever seated leg raise crunch",
     "sets": 3,
     "reps": "10-12",
@@ -32303,7 +32303,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1688",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lunge with twist",
     "sets": 3,
     "reps": "10-12",
@@ -32356,7 +32356,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2312",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lying elbow to knee",
     "sets": 3,
     "reps": "10-12",
@@ -32384,7 +32384,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0620",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lying leg raise flat bench",
     "sets": 3,
     "reps": "10-12",
@@ -32409,7 +32409,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0865",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Lying leg-hip raise",
     "sets": 3,
     "reps": "10-12",
@@ -32964,7 +32964,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0634",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Negative crunch",
     "sets": 3,
     "reps": "10-12",
@@ -32989,7 +32989,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1495",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Oblique crunch v. 2",
     "sets": 3,
     "reps": "10-12",
@@ -33015,7 +33015,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0635",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Oblique crunches floor",
     "sets": 3,
     "reps": "10-12",
@@ -33172,7 +33172,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0640",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "One arm slam (with medicine ball)",
     "sets": 3,
     "reps": "10-12",
@@ -33306,7 +33306,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0641",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Otis up",
     "sets": 3,
     "reps": "10-12",
@@ -33384,7 +33384,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3147",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Pelvic tilt",
     "sets": 3,
     "reps": "10-12",
@@ -33522,7 +33522,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1687",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Posterior step to overhead reach",
     "sets": 3,
     "reps": "10-12",
@@ -33579,7 +33579,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3119",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Potty squat",
     "sets": 3,
     "reps": "10-12",
@@ -33634,7 +33634,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0648",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Power clean",
     "sets": 3,
     "reps": "10-12",
@@ -33664,7 +33664,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3665",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Power point plank",
     "sets": 3,
     "reps": "10-12",
@@ -33692,7 +33692,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3203",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Prisoner half sit-up (male)",
     "sets": 3,
     "reps": "10-12",
@@ -33717,7 +33717,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1707",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Prone twist on stability ball",
     "sets": 3,
     "reps": "10-12",
@@ -33772,7 +33772,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0650",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Pull-in (on stability ball)",
     "sets": 3,
     "reps": "10-12",
@@ -34200,7 +34200,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0664",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Push-up to side plank",
     "sets": 3,
     "reps": "10-12",
@@ -34256,7 +34256,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3201",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Quarter sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -34412,7 +34412,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1582",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Reclining big toe pose with rope",
     "sets": 3,
     "reps": "10-12",
@@ -34624,7 +34624,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0872",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Reverse crunch",
     "sets": 3,
     "reps": "10-12",
@@ -34781,7 +34781,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3663",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Reverse plank with leg lift",
     "sets": 3,
     "reps": "10-12",
@@ -34916,7 +34916,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2204",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Roller body saw",
     "sets": 3,
     "reps": "10-12",
@@ -34996,7 +34996,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2206",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Roller reverse crunch",
     "sets": 3,
     "reps": "10-12",
@@ -35184,7 +35184,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1585",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Runners stretch",
     "sets": 3,
     "reps": "10-12",
@@ -35210,7 +35210,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0687",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Russian twist",
     "sets": 3,
     "reps": "10-12",
@@ -35394,7 +35394,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0689",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Seated leg raise",
     "sets": 3,
     "reps": "10-12",
@@ -35469,7 +35469,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0691",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Seated side crunch (wall)",
     "sets": 3,
     "reps": "10-12",
@@ -35496,7 +35496,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1587",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Seated wide angle pose sequence",
     "sets": 3,
     "reps": "10-12",
@@ -35525,7 +35525,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0697",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Self assisted inverse leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -35551,7 +35551,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1766",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Self assisted inverse leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -35578,7 +35578,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0696",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Self assisted inverse leg curl (on floor)",
     "sets": 3,
     "reps": "10-12",
@@ -35686,7 +35686,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3699",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Shoulder tap",
     "sets": 3,
     "reps": "10-12",
@@ -35767,7 +35767,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0705",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Side bridge v. 2",
     "sets": 3,
     "reps": "10-12",
@@ -35794,7 +35794,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0709",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Side hip (on parallel bars)",
     "sets": 3,
     "reps": "10-12",
@@ -36034,7 +36034,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3213",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Side-to-side toe touch (male)",
     "sets": 3,
     "reps": "10-12",
@@ -36138,7 +36138,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0730",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Single leg platform slide",
     "sets": 3,
     "reps": "10-12",
@@ -36220,7 +36220,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0735",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Sit-up v. 2",
     "sets": 3,
     "reps": "10-12",
@@ -36245,7 +36245,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3679",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Sit-up with arms on chest",
     "sets": 3,
     "reps": "10-12",
@@ -36746,7 +36746,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1496",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Sledge hammer",
     "sets": 3,
     "reps": "10-12",
@@ -37143,7 +37143,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0756",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Smith hip raise",
     "sets": 3,
     "reps": "10-12",
@@ -38148,7 +38148,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0777",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Spell caster",
     "sets": 3,
     "reps": "10-12",
@@ -38254,7 +38254,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2329",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Spine twist",
     "sets": 3,
     "reps": "10-12",
@@ -38423,7 +38423,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2297",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Stability ball crunch (full range hands behind head)",
     "sets": 3,
     "reps": "10-12",
@@ -38609,7 +38609,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1599",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Standing hamstring and calf stretch with strap",
     "sets": 3,
     "reps": "10-12",
@@ -38688,7 +38688,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0795",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "Standing single leg curl",
     "sets": 3,
     "reps": "10-12",
@@ -38713,7 +38713,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0796",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Standing wheel rollerout",
     "sets": 3,
     "reps": "10-12",
@@ -38825,7 +38825,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3314",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Straddle maltese",
     "sets": 3,
     "reps": "10-12",
@@ -38851,7 +38851,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3298",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Straddle planche",
     "sets": 3,
     "reps": "10-12",
@@ -38931,7 +38931,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0805",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Suspended abdominal fallout",
     "sets": 3,
     "reps": "10-12",
@@ -38986,7 +38986,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0807",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Suspended reverse crunch",
     "sets": 3,
     "reps": "10-12",
@@ -39356,7 +39356,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0871",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Tuck crunch",
     "sets": 3,
     "reps": "10-12",
@@ -39438,7 +39438,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2802",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Twisted leg raise",
     "sets": 3,
     "reps": "10-12",
@@ -39466,7 +39466,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2801",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Twisted leg raise (female)",
     "sets": 3,
     "reps": "10-12",
@@ -39572,7 +39572,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3420",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "V-sit on floor",
     "sets": 3,
     "reps": "10-12",
@@ -39597,7 +39597,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0826",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Vertical leg raise (on parallel bars)",
     "sets": 3,
     "reps": "10-12",
@@ -39849,7 +39849,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0832",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted crunch",
     "sets": 3,
     "reps": "10-12",
@@ -39874,7 +39874,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_3670",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted decline sit-up",
     "sets": 3,
     "reps": "10-12",
@@ -39954,7 +39954,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2135",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted front plank",
     "sets": 3,
     "reps": "10-12",
@@ -40008,7 +40008,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0866",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted hanging leg-hip raise",
     "sets": 3,
     "reps": "10-12",
@@ -40197,7 +40197,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0840",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted overhead crunch (on stability ball)",
     "sets": 3,
     "reps": "10-12",
@@ -40277,7 +40277,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0846",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted russian twist",
     "sets": 3,
     "reps": "10-12",
@@ -40304,7 +40304,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0845",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted russian twist (legs up)",
     "sets": 3,
     "reps": "10-12",
@@ -40331,7 +40331,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_2371",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted russian twist v. 2",
     "sets": 3,
     "reps": "10-12",
@@ -40384,7 +40384,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0849",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted seated twist (on stability ball)",
     "sets": 3,
     "reps": "10-12",
@@ -40411,7 +40411,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0850",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Weighted side bend (on stability ball)",
     "sets": 3,
     "reps": "10-12",
@@ -40700,7 +40700,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0857",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Wheel rollerout",
     "sets": 3,
     "reps": "10-12",
@@ -40857,7 +40857,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_0858",
-    "muscle": "Abdominaux",
+    "muscle": "Abdos",
     "name": "Wind sprints",
     "sets": 3,
     "reps": "10-12",
@@ -40884,7 +40884,7 @@ export const exerciseLibrary = [
     },
   {
     "id": "og_1604",
-    "muscle": "Ischio-Jambiers",
+    "muscle": "Ischios",
     "name": "World greatest stretch",
     "sets": 3,
     "reps": "10-12",
@@ -40962,4 +40962,135 @@ export const exerciseLibrary = [
     "eq": "weighted",
     "bp": "lower arms",
     }
+,
+  {
+    "id": "exo_new_1",
+    "muscle": "Pectoraux",
+    "name": "Développé Incliné Haltères (Incline Dumbbell Press)",
+    "sets": 3,
+    "reps": "8-12",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 120,
+    "note": "Banc à 30°. Priorité au haut des pecs.",
+    "subMuscle": "Faisceau claviculaire (Haut)",
+    "eq": "dumbbell"
+  },
+  {
+    "id": "exo_new_2",
+    "muscle": "Quadriceps",
+    "name": "Squat Sauté (Jump Squat)",
+    "sets": 3,
+    "reps": "10-15",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 60,
+    "note": "Pliométrie : atterris en douceur, genoux fléchis.",
+    "subMuscle": "Quadriceps & Fessiers (Puissance)",
+    "eq": "body weight"
+  },
+  {
+    "id": "exo_new_3",
+    "muscle": "Dos",
+    "name": "Rowing Meadows (Meadows Row)",
+    "sets": 3,
+    "reps": "10-12",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 90,
+    "note": "Barre en landmine, tire le coude haut et en arrière.",
+    "subMuscle": "Grand dorsal & Haut du dos",
+    "eq": "barbell"
+  },
+  {
+    "id": "exo_new_4",
+    "muscle": "Cardio",
+    "name": "Poussée de Traîneau (Sled Push)",
+    "sets": 3,
+    "reps": "20-30",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 90,
+    "note": "Unité : mètres. Corps incliné à 45°, petits pas puissants.",
+    "subMuscle": "Jambes & Cardio",
+    "eq": "sled"
+  },
+  {
+    "id": "exo_new_5",
+    "muscle": "Quadriceps",
+    "name": "Saut sur Box (Box Jump)",
+    "sets": 3,
+    "reps": "6-8",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 90,
+    "note": "Explosivité. Redescends en marchant.",
+    "subMuscle": "Quadriceps & Fessiers (Puissance)",
+    "eq": "body weight"
+  },
+  {
+    "id": "exo_new_6",
+    "muscle": "Abdos",
+    "name": "Gainage Creux (Hollow Body Hold)",
+    "sets": 3,
+    "reps": "20-40",
+    "tempo": "2-0-1-0",
+    "unit": "seconds",
+    "rest": 45,
+    "note": "Bas du dos plaqué au sol, bras et jambes tendus.",
+    "subMuscle": "Grand droit & Transverse",
+    "eq": "body weight"
+  },
+  {
+    "id": "exo_new_7",
+    "muscle": "Fessiers",
+    "name": "Step-up Haltères sur Box Haute (High Box Step-up)",
+    "sets": 3,
+    "reps": "10/jambe",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 75,
+    "note": "Pousse uniquement avec la jambe sur la box.",
+    "subMuscle": "Grand fessier",
+    "eq": "dumbbell"
+  },
+  {
+    "id": "exo_new_8",
+    "muscle": "Dos",
+    "name": "Tirage Bras Tendus Corde (Straight-Arm Rope Pulldown)",
+    "sets": 3,
+    "reps": "12-15",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 60,
+    "note": "Isole le grand dorsal, bras quasi tendus.",
+    "subMuscle": "Grand dorsal",
+    "eq": "cable"
+  },
+  {
+    "id": "exo_new_9",
+    "muscle": "Épaules",
+    "name": "Élévations en Y Banc Incliné (Incline Y-Raise)",
+    "sets": 3,
+    "reps": "12-15",
+    "tempo": "2-0-1-0",
+    "unit": "reps",
+    "rest": 60,
+    "note": "Petite charge, pouces vers le haut. Bas des trapèzes et arrière d'épaule.",
+    "subMuscle": "Faisceau postérieur & Trapèzes inférieurs",
+    "eq": "dumbbell"
+  },
+  {
+    "id": "exo_new_10",
+    "muscle": "Avant-bras",
+    "name": "Suspension à la Barre (Dead Hang)",
+    "sets": 3,
+    "reps": "30-60",
+    "tempo": "2-0-1-0",
+    "unit": "seconds",
+    "rest": 60,
+    "note": "Unité : secondes. Grip, décompression de la colonne.",
+    "subMuscle": "Fléchisseurs des doigts",
+    "eq": "body weight"
+  },
 ];
